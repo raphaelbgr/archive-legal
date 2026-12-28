@@ -4,7 +4,7 @@ body{background:#0c0e12;color:#f3f5fa;font-family:-apple-system,Segoe UI,Roboto,
 main{max-width:760px;margin:0 auto} h1{font-size:26px} h2{font-size:18px;margin-top:28px;color:#30d158} p,li{color:#c8cede;font-size:15px}
 .updated{color:#9aa2b6;font-size:13px} a{color:#30d158}</style></head><body><main>
 <h1>Archive — Home Video Player · Privacy Policy</h1>
-<p class="updated">Last updated: September 28, 2026</p>
+<p class="updated">Last updated: December 28, 2026</p>
 <p>This policy covers Archive for Android TV / Google TV and Apple TV. The sections below describe each platform separately.</p>
 
 <section id="android-tv">
@@ -24,10 +24,10 @@ main{max-width:760px;margin:0 auto} h1{font-size:26px} h2{font-size:18px;margin-
 
 <section id="apple-tv">
 <h2>Apple TV version</h2>
-<p>Archive is a media player for your own files. It is built so your data stays yours: <strong>we do not collect, sell, or share any personal data, and none of it ever reaches us. Almost everything the app knows lives only on your Apple TV. The one exception is your favorites, which are also kept in your own iCloud account, as described below.</strong></p>
+<p>Archive is a media player for your own files. It is built so your data stays yours: <strong>almost everything the app knows lives only on your Apple TV. There are two exceptions: your favorites, which are also kept in your own iCloud account, and usage and crash reports, which are sent only if you turn them on. Both are described below. We never sell your data.</strong></p>
 
 <h2>How the app works — and what network access it uses</h2>
-<p>Archive connects to computers and NAS drives <em>on your own local network</em> using the SMB file-sharing protocol (the same standard Windows, macOS, and NAS devices use to share folders). It uses this access for exactly one purpose: listing and streaming the media files you point it at. The app talks only to the devices you add, to Apple's App Store services for purchases, and to your own iCloud account to keep a copy of your favorites. Archive has no server of its own; nothing is ever sent to us.</p>
+<p>Archive connects to computers and NAS drives <em>on your own local network</em> using the SMB file-sharing protocol (the same standard Windows, macOS, and NAS devices use to share folders). It uses this access for exactly one purpose: listing and streaming the media files you point it at. The app talks only to the devices you add, to Apple's App Store services for purchases, to your own iCloud account to keep a copy of your favorites, and, only if you turn on usage and crash reports, to Google Firebase. Archive has no server of its own.</p>
 
 <h2>What is stored on the device — locally and encrypted</h2>
 <ul>
@@ -40,21 +40,30 @@ main{max-width:760px;margin:0 auto} h1{font-size:26px} h2{font-size:18px;margin-
 <h2>What we never do</h2>
 <ul>
 <li>No accounts, no sign-up, no email collection — the app works entirely without identifying you.</li>
-<li>No analytics, no tracking SDKs, no advertising, no fingerprinting. Nothing about you or your usage is sent to us, and nothing is sent to anyone else apart from the favorites copy in your own iCloud account described above.</li>
+<li>No advertising, no tracking across other apps or websites, no fingerprinting. Nothing about your usage is sent unless you turn on usage and crash reports.</li>
 <li>Your media never leaves your network. Streaming happens directly between your Apple TV and your own devices.</li>
 </ul>
 
-<h2>Analytics — only ever with your consent</h2>
-<p>Today the app includes no analytics of any kind. If a future version offers optional, anonymous usage statistics to help improve the app, they will be <strong>strictly opt-in</strong>: nothing will be collected unless you explicitly agree and accept, the choice will be clearly presented, and saying no (or nothing) will change nothing about how the app works.</p>
+<h2>Usage and crash reports — only with your consent</h2>
+<p>Starting with version 1.1.1, Archive for Apple TV can send usage and crash reports. They are <strong>off until you turn them on</strong>. The app asks once, after a video you watched, and nothing is sent before you agree. Saying no changes nothing about how the app works. Versions before 1.1.1 include no analytics.</p>
+<p>If you agree, the reports are sent through Google Analytics for Firebase and Firebase Crashlytics, and include:</p>
+<ul>
+<li>which features are used and what goes wrong, in broad categories: for example, that a 4K video played, that a connection failed, or that the purchase screen was opened and how the purchase ended;</li>
+<li>technical details of a crash: the parts of the app's code that were running and the state of the device. The error text is removed on the Apple TV before the report is sent;</li>
+<li>the app version, Apple TV model, tvOS version, language, and an approximate location such as country, which Google derives from the network address;</li>
+<li>random IDs created for this installation of the app. They are not linked to your name, email, or Apple Account.</li>
+</ul>
+<p>The reports never include file names, folder names, server names or addresses, user names, or passwords. We use them only to improve and fix Archive, not for advertising.</p>
+<p>You can turn the reports off at any time in Settings, under Privacy. Sending stops, and the analytics data and unsent crash reports kept on the Apple TV are deleted. Reports already received by Google are kept for the period set in Firebase. Google handles them under its <a href="https://policies.google.com/privacy">Privacy Policy</a>; see also <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
 
 <h2>Purchases</h2>
 <p>Optional purchases (Archive Pro) are processed entirely by Apple through the App Store. We receive only Apple's anonymized transaction confirmation — never your payment details or identity.</p>
 
 <h2>Children</h2>
-<p>The app collects no data from anyone, including children.</p>
+<p>The app collects no data from anyone, including children, unless usage and crash reports are turned on. Leave them off if a child uses the app.</p>
 
 <h2>Changes</h2>
-<p>If this policy ever changes, the updated version will be posted at this address with a new date. Material changes (such as introducing the opt-in analytics described above) will also be announced in the app's release notes.</p>
+<p>If this policy ever changes, the updated version will be posted at this address with a new date. Material changes will also be announced in the app's release notes.</p>
 
 </section>
 <h2>Contact</h2>
