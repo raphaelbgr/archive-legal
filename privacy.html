@@ -4,22 +4,54 @@ body{background:#0c0e12;color:#f3f5fa;font-family:-apple-system,Segoe UI,Roboto,
 main{max-width:760px;margin:0 auto} h1{font-size:26px} h2{font-size:18px;margin-top:28px;color:#30d158} p,li{color:#c8cede;font-size:15px}
 .updated{color:#9aa2b6;font-size:13px} a{color:#30d158}</style></head><body><main>
 <h1>Archive — Home Video Player · Privacy Policy</h1>
-<p class="updated">Last updated: December 28, 2026</p>
-<p>This policy covers Archive for Android TV / Google TV and Apple TV. The sections below describe each platform separately.</p>
+<p class="updated">Last updated: December 30, 2026</p>
+<p>This policy covers Archive for Android TV / Google TV (from Google Play), Fire TV (from the Amazon Appstore), and Apple TV. The sections below describe each platform separately.</p>
 
 <section id="android-tv">
 <h2>Android TV and Google TV</h2>
-<p>Archive plays media from the network drives you connect. It uses SMB, a network file-sharing protocol, to access those files. Saved network passwords are encrypted on the TV using a key protected by Android Keystore. Network settings and the library index are kept on the device. Archive does not require an Archive account.</p>
+<p>Archive plays media from the network drives you connect. It uses SMB, a network file-sharing protocol, to access those files. Saved network passwords are encrypted on the TV using a key protected by Android Keystore. Network settings, favorites, watch history, and the library index are stored on the TV. If app backup is turned on for your device, the system may include this data in a backup kept in your Google account. Archive does not require an Archive account.</p>
 
 <h3>Google Play purchases and diagnostic data</h3>
-<p>Archive Pro purchases on Android are handled by Google Play. Archive receives purchase status and transaction information to manage Pro access. It does not receive your payment card details.</p>
-<p>The Android app includes Google Play Billing Library 9.1.0. This library collects and sends technical diagnostic data to Google, including Billing response codes, error messages, limited exception information, app and library versions, Android version, device model and build information, total device memory, and temporary identifiers used to correlate Billing operations. Its data transport component also includes network type, language, locale, time zone, and mobile operator information when available.</p>
+<p>Archive Pro purchases in the Google Play version are handled by Google Play. Archive receives purchase status and transaction information to manage Pro access. It does not receive your payment card details.</p>
+<p>The Google Play version includes Google Play Billing Library 9.1.0. This library collects and sends technical diagnostic data to Google, including Billing response codes, error messages, limited exception information, app and library versions, Android version, device model and build information, total device memory, and temporary identifiers used to correlate Billing operations. Its data transport component also includes network type, language, locale, time zone, and mobile operator information when available.</p>
 <p>Billing connects when the app starts, so this diagnostic reporting can occur even if you do not make a purchase. Archive has no setting to disable it. The data is used for diagnostic analytics and is disclosed as collected and shared with Google. Reports can be queued on the device before transmission; this is not described as memory-only, ephemeral processing. Diagnostic reports are sent to Google's endpoint over HTTPS, which encrypts them in transit.</p>
 <p>Google handles the information it receives under its <a href="https://policies.google.com/privacy">Privacy Policy</a>. Archive does not set Google's retention period or provide an in-app way to erase reports already received by Google. For questions about data handled by Google, see its <a href="https://policies.google.com/privacy#infochoices">privacy controls</a>. You can also contact us at the address below.</p>
 
+<h3>Usage and crash reports: only with your consent</h3>
+<p>The Google Play version 1.0.2 and earlier have no usage or crash reports. Versions after 1.0.2 can send them, and they work as described under <a href="#fire-tv-reports">Usage and crash reports on Fire TV</a>: off until you agree, and you can turn them off at any time. This is separate from the Google Play Billing diagnostics described above.</p>
+
 <h3>Your files and local data</h3>
-<p>Playing your own files requires access to the network share you choose. Optional local companion-server and web-remote features communicate over your home network. Saved app data can be removed by clearing Archive's storage in Android settings. This does not delete files on your network drive or data already received by Google.</p>
-<p>The Android diagnostic reporting described above is automatic and also applies when the app is used by a child. The Apple TV statements below about analytics and purchases apply only to the Apple TV version.</p>
+<p>Playing your own files requires access to the network share you choose. Optional local companion-server and web-remote features communicate over your home network. Saved app data can be removed by clearing Archive's storage in Android settings. This does not delete files on your network drive, backups, or data already received by Google.</p>
+<p>The Google Play Billing diagnostic reporting described above is automatic and also applies when the app is used by a child. The Apple TV statements below about analytics and purchases apply only to the Apple TV version.</p>
+</section>
+
+<section id="fire-tv">
+<h2>Fire TV (Amazon Appstore)</h2>
+<p>Archive plays media from the network drives you connect. It uses SMB, a network file-sharing protocol, to access those files. Saved network passwords are encrypted on the TV using a key protected by Android Keystore. Archive does not require an Archive account, and Archive has no server that receives your files or your library.</p>
+
+<h3>Amazon purchases</h3>
+<p>Archive Pro purchases on Fire TV are handled by the Amazon Appstore, not by Google Play. Archive receives the purchase status and receipt to manage Pro access. It does not receive your payment card details.</p>
+<p>To offer and check purchases, the app includes Amazon's Appstore SDK, version 3.0.9. The app can contact the Appstore when it opens, even if you do not make a purchase. Amazon may receive technical information about the app and your device through it. Archive has no setting to disable this. Amazon handles the information it receives under its <a href="https://www.amazon.com/privacy">Privacy Notice</a>.</p>
+
+<h3 id="fire-tv-reports">Usage and crash reports: only with your consent</h3>
+<p>Archive can send usage and crash reports. They are <strong>off until you turn them on</strong>. The app asks once, after a video you watched, and no report is sent before you agree. Saying no changes nothing about how the app works.</p>
+<p>If you agree, the reports are sent to Google through Google Analytics for Firebase and Firebase Crashlytics, and include:</p>
+<ul>
+<li>which features are used and what goes wrong, in broad categories: for example, that a 4K video played or that a connection failed;</li>
+<li>the plan chosen on the purchase screen and how the purchase ended, such as completed or cancelled;</li>
+<li>technical details of a crash: the parts of the app's code that were running and the state of the device. The error text is removed on the TV before the report is sent;</li>
+<li>the app version, device model, system version, language, time zone, and an approximate location, such as country, which Google derives from the network address;</li>
+<li>random IDs created for this installation of the app. They are not linked to your name, email, or Amazon account.</li>
+</ul>
+<p>The reports never include file names, folder names, server names or addresses, user names, or passwords. Archive does not collect the advertising ID. We use the reports only to improve and fix Archive, not for advertising.</p>
+<p>You can turn the reports off at any time in Settings, under About. Sending stops, reports not sent yet are deleted from the TV, and the analytics ID is reset. Reports already received by Google are kept for the period set in Firebase. Google handles them under its <a href="https://policies.google.com/privacy">Privacy Policy</a>; see also <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
+
+<h3>Your files and local data</h3>
+<p>Playing your own files requires access to the network share you choose. Optional local companion-server and web-remote features communicate over your home network. Network settings, favorites, watch history, and the library index are stored on the TV. If app backup is available and turned on for your device, the system may include this data in a backup kept by Amazon.</p>
+<p>Saved app data can be removed by clearing Archive's data in the Fire TV settings. This does not delete files on your network drive, backups, or data already received by Amazon or Google.</p>
+
+<h3>Children</h3>
+<p>Leave usage and crash reports off if a child uses the app. The Amazon purchase features described above are present for every viewer.</p>
 </section>
 
 <section id="apple-tv">
